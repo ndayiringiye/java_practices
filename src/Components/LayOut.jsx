@@ -13,6 +13,8 @@ const LayOut = () => {
             <Link  to="/contact-us">Contact</Link>
             <Link  to="/project">Projects</Link>
             <Link  to="/learning">randing</Link>
+            <Link  to="/todos">todos</Link>
+
         </div>
     </nav>
     <div>

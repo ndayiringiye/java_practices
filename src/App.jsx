@@ -7,7 +7,7 @@ import LayOut from "./Components/LayOut";
 import Test from "./Components/Test";
 import TestLayOut from "./Components/TestLayOut";
 import Learning from "./Components/Learning"
-
+import Todos from "./Pages/Todos";
 const App = () => {
   return (
     <div>
@@ -22,6 +22,9 @@ const App = () => {
           <Route path="/contact-us" element={<ContactUs/>} />
           <Route path="/project" element={<Project/>} />
           <Route path="/learning" element={<Learning/>} />
+          <Route path="/todos" element={<Todos/>} />
+
+
            
         </Route>
         </Routes>
