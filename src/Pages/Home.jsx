@@ -1,3 +1,5 @@
+import SelectCountry from "./SelectCountry"
+
 const Home = () => {
   return (
  <div className="bg-green-900">
@@ -6,6 +8,7 @@ const Home = () => {
     <h3 className="text-blue-400 font-semibold text-center">I'am developer</h3>
     <p className="text-white " >Lorem ipsum dolor sit amet, consectetur adipisicing elit. Excepturi nobis accusantium obcaecati, nisi veniam quaerat laudantium, vitae exercitationem eum cumque illum laborum odit molestias sit tempore officiis eos recusandae quis ratione quidem vel. Distinctio sequi veniam, rerum tempore iure fugit facere nulla blanditiis id dicta commodi quibusdam iusto saepe totam.</p>
  </div>
+ <SelectCountry />
  </div> 
   )
 }
