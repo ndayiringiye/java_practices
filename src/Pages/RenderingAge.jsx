@@ -18,11 +18,6 @@ useEffect(() =>{
 
      
     }
-  
-    
-  
-  
-  
     return (
       <div className="bg-blue-300">
       <div className="grid grid-cols-4 gap-4 w-11/12 mx-auto bg-blue-300 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">

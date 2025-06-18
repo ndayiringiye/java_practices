@@ -1,25 +1,35 @@
 import React from 'react'
-import { Link, Links, Outlet } from 'react-router'
+import { Link, Outlet } from 'react-router-dom'
 
 const LayOut = () => {
   return (
     <>
-    <nav className='bg-blue-600 flex justify-between items-center px-6 text-white'>
-        <h2>
-            <Link to="/">coding school</Link>
-             </h2>
-        <div  className='bg-blue-600 flex justify-between gap-10 py-2 px-3'>
-            <Link  to="/">Home</Link>
-            <Link  to="/contact-us">Contact</Link>
-            <Link  to="/project">Projects</Link>
-            <Link  to="/learning">randing</Link>
-            <Link  to="/todos">todos</Link>
-
+      <nav className="bg-blue-800 text-white px-6 py-4 shadow-md">
+        <div className="container mx-auto flex justify-between items-center">
+          <h1 className="text-2xl font-bold">My Status</h1>
+          <ul className="flex space-x-6 text-lg">
+            <li>
+              <Link to="/" className="hover:text-yellow-300 transition">Home</Link>
+            </li>
+            <li>
+              <Link to="/contact-us" className="hover:text-yellow-300 transition">Contact</Link>
+            </li>
+            <li>
+              <Link to="/project" className="hover:text-yellow-300 transition">Projects</Link>
+            </li>
+            <li>
+              <Link to="/learning" className="hover:text-yellow-300 transition">Learning</Link>
+            </li>
+            <li>
+              <Link to="/todos" className="hover:text-yellow-300 transition">Todos</Link>
+            </li>
+          </ul>
         </div>
-    </nav>
-    <div>
-        <Outlet/>
-    </div>
+      </nav>
+
+      <main className=" bg-gray-100">
+        <Outlet />
+      </main>
     </>
   )
 }

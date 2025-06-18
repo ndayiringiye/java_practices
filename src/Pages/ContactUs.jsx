@@ -2,13 +2,31 @@ import React from 'react'
 
 const ContactUs = () => {
   return (
-    <div className='w-11/12 mx-auto bg-blue-400'>
-        <h2 className='text-red-400'>Contact me </h2>
-        <form action="" className=' grid grid-cols-1'>
-            <input type="text" placeholder='Enter your name' className="border borde-red-400"/>
-            <textarea name="message" id="sms" placeholder='Enter you message'></textarea>
-            <button className='border-2 border-blue-400 ruonded-md text-white outline-none hover:green-900 bg-blue-400'>Submit</button>
-        </form>
+    <div className='w-11/12 max-w-2xl mx-auto bg-blue-100 p-6 rounded-xl shadow-md mt-10'>
+      <h2 className='text-2xl text-blue-900 font-semibold mb-4'>Contact Me</h2>
+
+      <form className='grid grid-cols-1 gap-4'>
+        <input
+          type="text"
+          placeholder='Enter your name'
+          className="p-3 border border-blue-400 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+        />
+
+        <textarea
+          name="message"
+          id="sms"
+          placeholder='Enter your message'
+          rows="5"
+          className="p-3 border border-blue-400 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+        ></textarea>
+
+        <button
+          type="submit"
+          className='bg-blue-500 text-white py-2 px-4 rounded-md hover:bg-blue-700 transition'
+        >
+          Submit
+        </button>
+      </form>
     </div>
   )
 }
